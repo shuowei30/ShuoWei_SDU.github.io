@@ -1,5 +1,11 @@
 main:
-  - title: "Degree conditions for k-strong orientations of digraphs"
+  - title: "Cycles in Regular Multipartite Tournaments"
+    authors: 'Yufei Chang, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
+    conference: "arXiv:2611.06468"
+    page: "https://arxiv.org/abs/2611.06468"
+    pdf: "https://arxiv.org/pdf/2611.06468"
+    
+  - title: "Degree Conditions for k-strong Orientations of Digraphs"
     authors: '<a href="https://imada.sdu.dk/u/jbj/">Jørgen Bang-Jensen</a>, <strong>Shuo Wei</strong>'
     conference: "arXiv:2609.36551"
     page: "https://arxiv.org/abs/2609.36551"
@@ -17,7 +23,7 @@ main:
     page: "https://arxiv.org/abs/2608.14432"
     pdf: "https://arxiv.org/pdf/2608.14432"
 
-  - title: "The Hajnal-Szemerédi theorem in digraphs revisited"
+  - title: "The Hajnal-Szemerédi Theorem in Digraphs Revisited"
     authors: 'Yufei Chang, <a href="https://louisdebiasio.github.io/">Louis DeBiasio</a>, <a href="https://search.asu.edu/profile/56072">H. A. Kierstead</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
     conference: "arXiv:2608.12207"
     page: "https://arxiv.org/abs/2608.12207"
