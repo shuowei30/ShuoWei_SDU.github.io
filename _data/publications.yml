@@ -1,4 +1,10 @@
 main:
+  - title: "On Win's Conjecture for Edge-Disjoint Perfect Matchings"
+    authors: 'Yufei Chang,<a href="https://sites.google.com/view/yangyang-cheng/home">Yangyang Cheng</a>, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
+    conference: "arXiv:2611.20093"
+    page: "https://arxiv.org/abs/2611.20093"
+    pdf: "https://arxiv.org/pdf/2611.20093"
+
   - title: "Cycles in Regular Multipartite Tournaments"
     authors: 'Yufei Chang, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
     conference: "arXiv:2611.06468"
@@ -12,13 +18,13 @@ main:
     pdf: "https://arxiv.org/pdf/2609.36551"
 
   - title: "Spanning H-subdivisions with Prescribed Path Lengths"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
+    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
     conference: "arXiv:2608.15786"
     page: "https://arxiv.org/abs/2608.15786"
     pdf: "https://arxiv.org/pdf/2608.15786"
 
   - title: "Nearly Balanced Spanning Subdivisions in Dense Digraphs"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
+    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
     conference: "arXiv:2608.14432"
     page: "https://arxiv.org/abs/2608.14432"
     pdf: "https://arxiv.org/pdf/2608.14432"
