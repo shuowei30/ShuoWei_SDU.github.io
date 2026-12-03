@@ -1,4 +1,10 @@
 main:
+  - title: "Blowing up the Pósa–Seymour theorem"
+    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
+    conference: "arXiv:2612.03689"
+    page: "https://arxiv.org/abs/2612.03689"
+    pdf: "https://arxiv.org/pdf/2612.03689"
+    
   - title: "On Win's Conjecture for Edge-Disjoint Perfect Matchings"
     authors: 'Yufei Chang,<a href="https://sites.google.com/view/yangyang-cheng/home">Yangyang Cheng</a>, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
     conference: "arXiv:2611.20093"
