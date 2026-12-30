@@ -9,11 +9,11 @@ figure a { display: block; border-radius: .45rem; }
 figure img { width: 100%; height: auto; display: block; border-radius: inherit; cursor: zoom-in; }
 figcaption { padding-top: .55rem; font-style: italic; color: var(--muted); font-size: 1.04rem; }
 dialog { color: white; background: transparent; width: min(94vw, 75rem); max-width: 98vw; max-height: 98dvh; border: 0; padding: 0; overflow: auto; }
-dialog::backdrop { background: rgb(4 14 24 / 94%); }
+dialog::backdrop { background: rgb(15 15 14 / 95%); }
 dialog img { display: block; max-width: 100%; max-height: 78vh; max-height: 78dvh; margin-inline: auto; object-fit: contain; }
 .controls { display: flex; justify-content: center; align-items: center; gap: .5rem; margin: .75rem auto 0; text-align: center; }
 .controls button { border: none; color: white; background: transparent; cursor: pointer; padding: .5rem; min-width: 2.75rem; font-size: 1.4rem; }
-.controls button:hover, .controls button:focus-visible { background: #23435f; border-radius: .35rem; }
+.controls button:hover, .controls button:focus-visible { background: #3c3b38; border-radius: .35rem; }
 .controls .close { margin-left: .5rem; }
 html:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 42rem) {
