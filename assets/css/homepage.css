@@ -5,7 +5,7 @@
   --ink: #161615;
   --body: #272624;
   --muted: #595853;
-  --accent: #78372f;
+  --accent: #ac332b;
   --underline: #999690;
   --line: #e3e1dd;
   --tint: #f7f6f3;
@@ -132,8 +132,7 @@ sup { line-height: 0; }
 .resources, .citation { display: inline; font: 500 .885rem/1.65 var(--sans); color: var(--muted); }
 .resources a, .resources span, .citation summary { display: inline-block; padding-block: .2rem; }
 .resources a:not(:first-child), .citation summary { margin-left: 1.1rem; }
-.resources a:not(:first-child), .resources a:first-child:not(.record) { font-weight: 600; }
-.resources a, .citation summary { color: var(--accent); }
+.resources a, .citation summary { color: var(--accent); font-size: .9375rem; font-weight: 600; }
 .resources .record { font-variant-numeric: tabular-nums; }
 .resources .journal { font-size: .96rem; }
 summary { cursor: pointer; }
@@ -200,6 +199,11 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; pad
   .mark img { width: 2.1rem; }
   .contacts { display: grid; grid-template-columns: max-content 1fr; column-gap: 1.5rem; }
   .email { grid-column: 1 / -1; }
+}
+@media screen and (max-width: 22rem) {
+  .resources .record { display: block; width: fit-content; }
+  .resources a:not(:first-child), .citation summary { margin-left: 1rem; }
+  .resources .record + a { margin-left: 0; }
 }
 @media print {
   body { font-size: 11pt; }
