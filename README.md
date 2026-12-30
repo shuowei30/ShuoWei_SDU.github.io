@@ -11,8 +11,10 @@ Website: <https://shuowei30.github.io/ShuoWei_SDU.github.io/>
 - `_data/talks.yml` lists talks and conferences.
 - `_layouts/homepage.html` and `_includes/` render the page.
 - `assets/css/homepage.css` controls the responsive layout and dark theme.
-- `assets/papers.js` adds paper search and BibTeX copying. The papers and citations also work without JavaScript.
+- `assets/homepage.js` adds paper search, BibTeX copying and dismissal of the birthday list in `_includes/personal.html`. Papers, citations and birthdays also work without JavaScript.
+- `assets/visitors.js` displays the historical Busuanzi site visitor count. The browser sends the public canonical URL to Busuanzi, which can see the request IP address. The count is an estimate based on daily unique visitors. The footer omits it if the service is unavailable or a browser privacy signal is active.
 - `assets/img/petersen.svg` is the navigation mark and favicon.
+- `travel.html` displays the photos in `_data/travel.yml`. To add a photograph, upload a web-ready copy to `assets/img/` and add its path, pixel dimensions, caption and alt text to the list. Photos appear in list order. The first two images form the opening pair.
 
 ## Maintenance
 

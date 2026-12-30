@@ -1,0 +1,52 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}"{% if site.auto_dark_mode %} class="auto-theme"{% endif %}>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel around the world | {{ site.title | escape }}</title>
+    <meta name="description" content="Travel photographs on Shuo Wei's homepage.">
+    <link rel="canonical" href="{{ site.canonical }}travel.html">
+    <link rel="icon" type="image/svg+xml" href="./assets/img/petersen.svg">
+    <link rel="stylesheet" href="./assets/css/homepage.css?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="./assets/css/travel.css?v={{ site.time | date: '%s' }}">
+    <script src="./assets/travel.js?v={{ site.time | date: '%s' }}" defer></script>
+  </head>
+  <body>
+    <nav class="navigation" aria-label="Main">
+      <div class="wrap">
+        <a href="./" class="mark"><img src="./assets/img/petersen.svg" width="50" height="50" alt="Shuo Wei's homepage"></a>
+        <a href="./">← Back to homepage</a>
+      </div>
+    </nav>
+    <main class="wrap">
+      <header>
+        <p>Beyond math</p>
+        <h1>Travel around the world</h1>
+      </header>
+      <div class="gallery">
+        {% for photo in site.data.travel %}
+        {% if forloop.first %}<div class="opening">{% endif %}
+        <figure{% if forloop.index <= 2 %} style="--aspect: {{ photo.width | times: 1.0 | divided_by: photo.height }}"{% endif %}>
+          <a href="./{{ photo.src | escape }}">
+            <img src="./{{ photo.src | escape }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}"{% if forloop.index > 2 %} loading="lazy"{% endif %}>
+          </a>
+          <figcaption>{{ photo.caption | escape }}</figcaption>
+        </figure>
+        {% if forloop.index == 2 %}</div>{% elsif forloop.first and forloop.last %}</div>{% endif %}
+        {% endfor %}
+      </div>
+    </main>
+    <dialog aria-labelledby="photo-caption">
+      <img alt="">
+      <div class="controls">
+        <button class="prev" type="button" aria-label="Previous photo">←</button>
+        <span id="photo-caption" aria-live="polite"></span>
+        <button class="next" type="button" aria-label="Next photo">→</button>
+        <button class="close" type="button" aria-label="Close photo" autofocus>×</button>
+      </div>
+    </dialog>
+  </body>
+</html>

@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ site.title | escape }} | Graph Theory · Shandong University</title>
+    <title>{{ site.title | escape }}'s Homepage</title>
     <meta name="description" content="{{ site.description | escape }}">
     <meta name="author" content="{{ site.title | escape }}">
     <link rel="canonical" href="{{ site.canonical }}">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="{{ site.title | escape }} | Graph Theory · Shandong University">
+    <meta property="og:title" content="{{ site.title | escape }}'s Homepage">
     <meta property="og:description" content="{{ site.description | escape }}">
     <meta property="og:url" content="{{ site.canonical }}">
     <meta property="og:image" content="{{ site.canonical }}assets/img/avatar.jpg">
@@ -18,7 +18,8 @@
     <link rel="icon" media="(prefers-color-scheme: dark)" href="{{ site.favicon_dark }}">
     <link rel="icon" type="image/svg+xml" sizes="any" href="./assets/img/petersen.svg">
     <link rel="stylesheet" href="./assets/css/homepage.css?v={{ site.time | date: '%s' }}">
-    <script src="./assets/papers.js?v={{ site.time | date: '%s' }}" defer></script>
+    <script src="./assets/homepage.js?v={{ site.time | date: '%s' }}" defer></script>
+    <script src="./assets/visitors.js?v={{ site.time | date: '%s' }}" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -48,7 +49,7 @@
         <a href="#about-me">About</a>
         <a href="#publications">Publications</a>
         <a href="#talks">Talks</a>
-        {% if site.cv_link %}<a href="{{ site.cv_link }}" class="cv" aria-label="Curriculum vitae (PDF)">CV <span aria-hidden="true">↗</span></a>{% endif %}
+        {% if site.cv_link %}<a href="{{ site.cv_link }}?v={{ site.time | date: '%Y%m%d' }}" class="cv" aria-label="Curriculum vitae (PDF)">CV <span aria-hidden="true">↗</span></a>{% endif %}
       </div>
     </nav>
     <main id="main-content" class="wrap">
@@ -63,14 +64,22 @@
             {% if site.github_link %}<a href="{{ site.github_link }}">GitHub</a>{% endif %}
           </nav>
         </div>
-        {% if site.avatar %}<img src="{{ site.avatar }}" class="portrait" alt="Shuo Wei on a mountain above the clouds" width="600" height="789" fetchpriority="high">{% endif %}
+        <div class="profile-photo">
+          {% if site.avatar %}<img src="{{ site.avatar }}" class="portrait" alt="Shuo Wei on a mountain above the clouds" width="600" height="789" fetchpriority="high">{% endif %}
+          {% include personal.html %}
+        </div>
       </header>
       {% include publications.md %}
       {% include talks.md %}
-      {% include personal.html %}
     </main>
     <footer class="wrap">
       <span>{{ site.title }} · Updated {{ site.time | date: "%B %Y" }}</span>
+      <span id="visitors" hidden title="Estimated by Busuanzi. Repeat visits from the same IP count once per day.">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a7 6 0 0 1 14 0v1M16 5a3.5 3.5 0 0 1 0 6.5M18 14a6 6 0 0 1 4 5v1"/>
+        </svg>
+        Visitors <strong></strong>
+      </span>
       {% if site.enable_footnote %}<span>Built with <a href="https://jekyllrb.com/">Jekyll</a> · Adapted from <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a></span>{% endif %}
       <a href="#top">Back to top ↑</a>
     </footer>

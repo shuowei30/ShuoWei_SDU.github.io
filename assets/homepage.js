@@ -1,3 +1,15 @@
+// The photo caption opens above the image on wide screens and below it on phones.
+const birthdays = document.querySelector('.birthday-log');
+document.addEventListener('click', event => {
+  if (birthdays?.open && !birthdays.contains(event.target)) birthdays.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && birthdays?.open) {
+    birthdays.open = false;
+    birthdays.querySelector('summary').focus();
+  }
+});
+
 // Every paper and citation is available without JavaScript.
 (() => {
   const list = document.querySelector('#publications');

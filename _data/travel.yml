@@ -1,0 +1,11 @@
+- src: assets/img/avatar.jpg
+  width: 600
+  height: 789
+  caption: Above the clouds
+  alt: Shuo Wei sitting on a rocky summit above a sea of clouds.
+
+- src: assets/img/background.jpg
+  width: 1206
+  height: 785
+  caption: Star trails over campus
+  alt: Star trails arc across the blue night sky above the illuminated university gate.

@@ -74,12 +74,47 @@ h4 a:hover, .events h3 a:hover { color: var(--blue); }
 .bio p { margin-top: .83rem; }
 .bio p a, .email { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; text-decoration-color: var(--line); }
 .bio p a:hover, .email:hover { text-decoration-color: currentColor; }
-.portrait { width: 100%; height: auto; border-radius: .55rem; }
+.profile-photo { position: relative; }
+.portrait { display: block; width: 100%; height: auto; border-radius: .55rem; }
+.birthday-log { position: relative; font: .875rem/1.5 var(--sans); }
+.birthday-log summary {
+  display: flex;
+  gap: .4rem;
+  justify-content: center;
+  align-items: center;
+  padding: .55rem 0 .25rem;
+  color: var(--muted);
+}
+.birthday-log summary::-webkit-details-marker { display: none; }
+.birthday-log summary::after {
+  content: "";
+  border: solid currentColor;
+  border-width: 0 1px 1px 0;
+  width: .35rem;
+  height: .35rem;
+  transform: translateY(-.1rem) rotate(45deg);
+}
+.birthday-log[open] summary::after { transform: translateY(.08rem) rotate(225deg); }
+.birthdays {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  width: max(100%, 12.6rem);
+  padding: .55rem 1rem;
+  list-style: none;
+  background: var(--surface);
+  border-radius: .55rem;
+  border: 1px solid var(--line);
+  box-shadow: 0 5px 18px rgb(14 43 72 / 12%);
+}
+.birthdays li { display: flex; justify-content: space-between; padding-block: .48rem; }
+.birthdays li + li { border-top: 1px solid var(--line); }
+.birthdays time { color: var(--muted); font-variant-numeric: tabular-nums; }
 .contacts { margin-top: 1.1rem; flex-wrap: wrap; gap: .1rem 1.4rem; font: 500 .94rem/1.5 var(--sans); }
 .contacts a { padding-block: .25rem; }
 .contacts .email { color: var(--ink); }
 
-section, aside, footer { border-top: 1px solid var(--line); }
+section, footer { border-top: 1px solid var(--line); }
 section { padding: 2rem 0 2.5rem; }
 .section-heading { justify-content: space-between; gap: .8rem; }
 .search { gap: .5rem; width: 13rem; padding: .4rem .6rem; border: 1px solid var(--line); border-radius: .35rem; color: var(--muted); }
@@ -122,9 +157,8 @@ summary { cursor: pointer; color: var(--blue); }
 .events li { display: grid; grid-template-columns: 12.25rem 1fr; gap: 1.15rem; padding-block: 1.35rem; }
 .when { color: var(--muted); font: .92rem/1.65 var(--sans); }
 .events .resources { display: block; margin-top: .16rem; }
-aside { padding-block: 1.1rem; }
-aside p { margin-top: .75rem; }
-.birthdays { margin: .6rem 0 0 1.25rem; color: var(--muted); font-size: 1rem; }
+#visitors { display: inline-flex; align-items: center; gap: .34rem; }
+#visitors strong { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); }
 footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; padding-block: 1.5rem 2.75rem; color: var(--muted); font: .84rem/1.5 var(--sans); }
 
 @media (max-width: 50rem) {
@@ -142,8 +176,11 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; pad
   h2 { font-size: 1.8rem; }
   h3, h4 { font-size: 1.18rem; }
   .intro { display: block; position: relative; padding-block: 1.5rem; }
-  .intro h1 { min-height: 5.25rem; display: flex; align-items: center; padding-right: 5rem; }
-  .portrait { position: absolute; right: 0; top: 1.5rem; width: 4.35rem; height: 5.25rem; object-fit: cover; object-position: center 68%; }
+  .intro h1 { min-height: 7.4rem; display: flex; align-items: center; padding: 0 6.45rem 1.5rem 0; }
+  .profile-photo { position: absolute; right: 0; top: 1.5rem; width: 6.25rem; }
+  .portrait { margin-inline: auto; width: 4.8rem; height: 5.45rem; object-fit: cover; object-position: center 68%; }
+  .birthday-log summary { font-size: .8rem; gap: .28rem; padding: .4rem 0; }
+  .birthdays { bottom: auto; top: 100%; }
   .contacts { margin-top: .75rem; column-gap: 1.2rem; }
   .email { flex-basis: 100%; }
   section { padding-block: 1.55rem; }
@@ -172,7 +209,7 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; pad
 }
 @media print {
   body { font-size: 11pt; }
-  .navigation, .search, .results, .citation, aside, footer { display: none; }
+  .navigation, .search, .results, .citation, .birthday-log, footer { display: none; }
   .wrap { width: 100%; }
   .intro, section { padding-block: .7rem; }
   .papers li, .events li { break-inside: avoid; }
