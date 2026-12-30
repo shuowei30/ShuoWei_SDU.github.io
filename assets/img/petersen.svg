@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>Petersen graph</title>
+  <style>
+    svg { color: #124b80; }
+    .star { color: #00847d; }
+    .spokes { stroke: #648bad; }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #97d1ff; }
+      .star { color: #74e5cf; }
+      .spokes { stroke: #82a5c1; }
+    }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-width="2.45" stroke-linejoin="round">
+    <path class="spokes" d="M32 5V18 M57.68 23.66L45.31 27.67 M47.87 53.84L40.23 43.33 M16.13 53.84L23.77 43.33 M6.32 23.66L18.69 27.67"/>
+    <polygon points="32,5 57.68,23.66 47.87,53.84 16.13,53.84 6.32,23.66"/>
+    <polygon class="star" points="32,18 40.23,43.33 18.69,27.67 45.31,27.67 23.77,43.33"/>
+  </g>
+  <g fill="currentColor">
+    <circle cx="32" cy="5" r="3.95"/>
+    <circle cx="57.68" cy="23.66" r="3.95"/>
+    <circle cx="47.87" cy="53.84" r="3.95"/>
+    <circle cx="16.13" cy="53.84" r="3.95"/>
+    <circle cx="6.32" cy="23.66" r="3.95"/>
+    <g class="star" fill="currentColor">
+      <circle cx="32" cy="18" r="3.15"/>
+      <circle cx="45.31" cy="27.67" r="3.15"/>
+      <circle cx="40.23" cy="43.33" r="3.15"/>
+      <circle cx="23.77" cy="43.33" r="3.15"/>
+      <circle cx="18.69" cy="27.67" r="3.15"/>
+    </g>
+  </g>
+</svg>

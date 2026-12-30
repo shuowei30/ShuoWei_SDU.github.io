@@ -1,117 +1,78 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en-US' }}">
+<html lang="{{ site.lang | default: 'en-US' }}"{% if site.auto_dark_mode %} class="auto-theme"{% endif %}>
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>Shuo Wei's Homepage</title>
-    <meta name="description" content="{{ site.description }}">
-    <meta name="author" content="{{ site.title }}">
-    {% if site.keywords %}<meta name="keywords" content="{{ site.keywords }}">{% endif %}
-    <meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0d1724" media="(prefers-color-scheme: dark)">
-    {% if site.canonical %}<link rel="canonical" href="{{ site.canonical }}">{% endif %}
-
+    <title>{{ site.title | escape }} | Graph Theory · Shandong University</title>
+    <meta name="description" content="{{ site.description | escape }}">
+    <meta name="author" content="{{ site.title | escape }}">
+    <link rel="canonical" href="{{ site.canonical }}">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Shuo Wei | Graph Theory | Shandong University">
-    <meta property="og:description" content="{{ site.description }}">
+    <meta property="og:title" content="{{ site.title | escape }} | Graph Theory · Shandong University">
+    <meta property="og:description" content="{{ site.description | escape }}">
     <meta property="og:url" content="{{ site.canonical }}">
     <meta property="og:image" content="{{ site.canonical }}assets/img/avatar.jpg">
     <meta property="og:image:alt" content="Portrait of Shuo Wei">
     <meta name="twitter:card" content="summary">
-
-    <link rel="icon" media="(prefers-color-scheme: dark)" href="{{ site.favicon_dark }}" type="image/png" sizes="64x64">
-    <link rel="icon" media="(prefers-color-scheme: light)" href="{{ site.favicon }}" type="image/png" sizes="64x64">
-
-    {% if site.font == "Sans Serif" %}
-    <link rel="stylesheet" href="./assets/css/font_sans_serif.css">
-    {% else %}
-    <link rel="stylesheet" href="./assets/css/font.css">
-    {% endif %}
-    {% if site.auto_dark_mode %}
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="./assets/css/publications.css">
-    {% else %}
-    <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
-    <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
-    {% endif %}
-    <link rel="stylesheet" href="./assets/css/liquid-glass.css">
-
+    <link rel="icon" href="{{ site.favicon }}">
+    <link rel="icon" media="(prefers-color-scheme: dark)" href="{{ site.favicon_dark }}">
+    <link rel="icon" type="image/svg+xml" sizes="any" href="./assets/img/petersen.svg">
+    <link rel="stylesheet" href="./assets/css/homepage.css?v={{ site.time | date: '%s' }}">
+    <script src="./assets/papers.js?v={{ site.time | date: '%s' }}" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Shuo Wei",
-      "url": "{{ site.canonical }}",
+      "name": {{ site.title | jsonify }},
+      "url": {{ site.canonical | jsonify }},
       "image": "{{ site.canonical }}assets/img/avatar.jpg",
-      "jobTitle": "Ph.D. Student",
+      "jobTitle": {{ site.position | jsonify }},
       "email": "mailto:{{ site.email }}",
       "affiliation": {
         "@type": "CollegeOrUniversity",
         "name": "Shandong University",
         "url": "https://www.sdu.edu.cn/"
       },
-      "sameAs": ["{{ site.github_link }}"],
-      "knowsAbout": ["Extremal graph theory", "Digraph theory", "Hamiltonicity", "Oriented graphs"]
+      "sameAs": [{{ site.github_link | jsonify }}, {{ site.google_scholar_link | jsonify }}, {{ site.orcid_link | jsonify }}],
+      "knowsAbout": ["Extremal graph theory", "Digraph theory", "Hamiltonian cycles", "Graph subdivisions"]
     }
     </script>
   </head>
-  <body id="top">
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-
-    <nav class="site-nav" aria-label="Section navigation">
-      <a class="site-nav__brand" href="#top">Shuo Wei</a>
-      <div class="site-nav__links">
+  <body id="top"{% if site.font == "Sans Serif" %} class="sans"{% endif %}>
+    <a class="skip" href="#main-content">Skip to content</a>
+    <nav class="navigation" aria-label="Main">
+      <div class="wrap">
+        <a href="#top" class="mark" aria-label="Shuo Wei, back to top" title="Petersen graph">
+          <img src="./assets/img/petersen.svg" width="50" height="50" alt="Petersen graph">
+        </a>
         <a href="#about-me">About</a>
-        <a href="#research-interests">Research</a>
-        <a href="#news">News</a>
-        <a href="#publications">Papers</a>
+        <a href="#publications">Publications</a>
         <a href="#talks">Talks</a>
+        {% if site.cv_link %}<a href="{{ site.cv_link }}" class="cv" aria-label="Curriculum vitae (PDF)">CV <span aria-hidden="true">↗</span></a>{% endif %}
       </div>
     </nav>
-
-    <main class="wrapper" id="main-content">
-      <header>
-        {% if site.avatar %}
-        <div class="image avatar">
-          <img src="{{ site.avatar }}" alt="Portrait of Shuo Wei" width="600" height="789" fetchpriority="high">
+    <main id="main-content" class="wrap">
+      <header id="about-me" class="intro">
+        <div class="bio">
+          <h1>{{ site.title | escape }}</h1>
+          {{ content }}
+          <nav class="contacts" aria-label="Contact and profiles">
+            <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
+            {% if site.google_scholar_link %}<a href="{{ site.google_scholar_link | escape }}">Google Scholar</a>{% endif %}
+            {% if site.orcid_link %}<a href="{{ site.orcid_link }}">ORCID</a>{% endif %}
+            {% if site.github_link %}<a href="{{ site.github_link }}">GitHub</a>{% endif %}
+          </nav>
         </div>
-        {% endif %}
-
-        <h1>{{ site.title }}</h1>
-
-        {% if site.position %}
-        <p class="position">
-          {% if site.position_link %}<a href="{{ site.position_link }}" rel="noopener" target="_blank">{{ site.position }}</a>{% else %}{{ site.position }}{% endif %}
-        </p>
-        {% endif %}
-
-        {% if site.affiliation %}
-        <p class="affiliation">
-          {% if site.affiliation_link %}<a href="{{ site.affiliation_link }}" rel="noopener" target="_blank">{{ site.affiliation }}</a>{% else %}{{ site.affiliation }}{% endif %}
-        </p>
-        {% endif %}
-
-        {% if site.email %}
-        <p class="email"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        {% endif %}
-
-        <nav class="profile-links" aria-label="External profile links">
-          {% if site.cv_link %}<a href="{{ site.cv_link }}">CV</a>{% endif %}
-          {% if site.github_link %}<a href="{{ site.github_link }}" rel="noopener" target="_blank">GitHub</a>{% endif %}
-          {% if site.google_scholar_link %}<a href="{{ site.google_scholar_link | escape }}" rel="noopener" target="_blank">Google Scholar</a>{% endif %}
-        </nav>
+        {% if site.avatar %}<img src="{{ site.avatar }}" class="portrait" alt="Shuo Wei on a mountain above the clouds" width="600" height="789" fetchpriority="high">{% endif %}
       </header>
-
-      <section class="content-card" aria-label="Academic profile">
-        {{ content }}
-      </section>
-
-      <footer>
-        {% if site.enable_footnote %}
-        <p><small>Built with Jekyll. Theme adapted from <a href="https://github.com/yaoyao-liu/minimal-light" target="_blank" rel="noopener">Minimal Light</a>.</small></p>
-        {% endif %}
-      </footer>
+      {% include publications.md %}
+      {% include talks.md %}
+      {% include personal.html %}
     </main>
+    <footer class="wrap">
+      <span>{{ site.title }} · Updated {{ site.time | date: "%B %Y" }}</span>
+      {% if site.enable_footnote %}<span>Built with <a href="https://jekyllrb.com/">Jekyll</a> · Adapted from <a href="https://github.com/yaoyao-liu/minimal-light">Minimal Light</a></span>{% endif %}
+      <a href="#top">Back to top ↑</a>
+    </footer>
   </body>
 </html>

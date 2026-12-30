@@ -1,7 +1,7 @@
 # Basic Information 
 title: Shuo Wei
 position: Ph.D. Student
-position_link: https://www.wgh-comb.net/members.html
+group_link: https://www.wgh-comb.net/members.html
 affiliation: School of Mathematics, Shandong University
 affiliation_link: https://www.math.sdu.edu.cn/
 email: shuowei@mail.sdu.edu.cn
@@ -17,7 +17,8 @@ canonical: https://shuowei30.github.io/ShuoWei_SDU.github.io/
 # If you don't need one of them, you may delete the corresponding line.
 cv_link: assets/files/curriculum_vitae.pdf
 github_link: https://github.com/shuowei30
-google_scholar_link: https://scholar.google.com/citations?user=24-tAU0AAAAJ&hl=zh-CN
+google_scholar_link: https://scholar.google.com/citations?user=24-tAU0AAAAJ&hl=en
+orcid_link: https://orcid.org/0009-0004-4031-6584
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 

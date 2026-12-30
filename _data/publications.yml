@@ -1,67 +1,57 @@
-main:
+preprints:
+  - title: "A Proof of Mader's Subdivision Conjecture"
+    authors: [Yufei Chang, Yangyang Cheng, Zhilan Wang, Shuo Wei]
+    arxiv: "2612.22664"
+    lean: "https://github.com/shuowei30/Mader-Subdivision-Conjecture"
+    summary: "We show that every digraph with minimum outdegree at least 27<i>k</i><sup>4</sup> contains a subdivision of the transitive tournament on <i>k</i> vertices."
+
   - title: "Blowing up the Pósa–Seymour theorem"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
-    conference: "arXiv:2612.03689"
-    page: "https://arxiv.org/abs/2612.03689"
-    pdf: "https://arxiv.org/pdf/2612.03689"
-    
+    authors: [Zhilan Wang, Shuo Wei]
+    arxiv: "2612.03689"
+
   - title: "On Win's Conjecture for Edge-Disjoint Perfect Matchings"
-    authors: 'Yufei Chang,<a href="https://sites.google.com/view/yangyang-cheng/home">Yangyang Cheng</a>, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
-    conference: "arXiv:2611.20093"
-    page: "https://arxiv.org/abs/2611.20093"
-    pdf: "https://arxiv.org/pdf/2611.20093"
+    authors: [Yufei Chang, Yangyang Cheng, Zhilan Wang, Shuo Wei]
+    arxiv: "2611.20093"
 
   - title: "Cycles in Regular Multipartite Tournaments"
-    authors: 'Yufei Chang, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
-    conference: "arXiv:2611.06468"
-    page: "https://arxiv.org/abs/2611.06468"
-    pdf: "https://arxiv.org/pdf/2611.06468"
-    
-  - title: "Degree Conditions for k-strong Orientations of Digraphs"
-    authors: '<a href="https://imada.sdu.dk/u/jbj/">Jørgen Bang-Jensen</a>, <strong>Shuo Wei</strong>'
-    conference: "arXiv:2609.36551"
-    page: "https://arxiv.org/abs/2609.36551"
-    pdf: "https://arxiv.org/pdf/2609.36551"
+    authors: [Yufei Chang, Zhilan Wang, Shuo Wei, Jin Yan]
+    arxiv: "2611.06468"
+
+  - title: "Degree conditions for k-strong orientations of digraphs"
+    bib_title: "Degree conditions for $k$-strong orientations of digraphs"
+    authors: [Jørgen Bang-Jensen, Shuo Wei]
+    arxiv: "2609.36551"
 
   - title: "Spanning H-subdivisions with Prescribed Path Lengths"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
-    conference: "arXiv:2608.15786"
-    page: "https://arxiv.org/abs/2608.15786"
-    pdf: "https://arxiv.org/pdf/2608.15786"
+    bib_title: "Spanning $H$-subdivisions with Prescribed Path Lengths"
+    authors: [Zhilan Wang, Shuo Wei]
+    arxiv: "2608.15786"
 
-  - title: "Nearly Balanced Spanning Subdivisions in Dense Digraphs"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>'
-    conference: "arXiv:2608.14432"
-    page: "https://arxiv.org/abs/2608.14432"
-    pdf: "https://arxiv.org/pdf/2608.14432"
+  - title: "Nearly balanced spanning subdivisions in dense digraphs"
+    authors: [Zhilan Wang, Shuo Wei]
+    arxiv: "2608.14432"
 
-  - title: "The Hajnal-Szemerédi Theorem in Digraphs Revisited"
-    authors: 'Yufei Chang, <a href="https://louisdebiasio.github.io/">Louis DeBiasio</a>, <a href="https://search.asu.edu/profile/56072">H. A. Kierstead</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
-    conference: "arXiv:2608.12207"
-    page: "https://arxiv.org/abs/2608.12207"
-    pdf: "https://arxiv.org/pdf/2608.12207"
+  - title: "The Hajnal-Szemerédi theorem in digraphs revisited"
+    authors: [Yufei Chang, Louis DeBiasio, H. A. Kierstead, Shuo Wei, Jin Yan]
+    arxiv: "2608.12207"
 
-  - title: "The Exact Minimum Total Degree Threshold for the Square of a Hamilton Cycle in Digraphs"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
-    conference: "arXiv:2607.13831"
-    page: "https://arxiv.org/abs/2607.13831"
-    pdf: "https://arxiv.org/pdf/2607.13831"
+  - title: "The exact total degree threshold for the square of a Hamilton cycle in digraphs"
+    authors: [Zhilan Wang, Shuo Wei, Jin Yan]
+    arxiv: "2607.13831"
 
   - title: "Oriented Discrepancy of the Square of Hamilton Cycles"
-    authors: 'Yufei Chang, <a href="https://sites.google.com/view/yangyang-cheng/home">Yangyang Cheng</a>, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
-    conference: "arXiv:2605.20746"
-    page: "https://arxiv.org/abs/2605.20746"
-    pdf: "https://arxiv.org/pdf/2605.20746"
+    authors: [Yufei Chang, Yangyang Cheng, Zhilan Wang, Shuo Wei, Jin Yan]
+    arxiv: "2605.20746"
 
   - title: "An Ore-type Theorem for Oriented Discrepancy of Hamilton Cycles"
-    authors: 'Yufei Chang, <a href="https://sites.google.com/view/yangyang-cheng/home">Yangyang Cheng</a>, <a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
-    conference: "arXiv:2603.18915v2"
-    page: "https://arxiv.org/abs/2603.18915"
-    pdf: "https://arxiv.org/pdf/2603.18915.pdf"
+    authors: [Yufei Chang, Yangyang Cheng, Zhilan Wang, Shuo Wei, Jin Yan]
+    arxiv: "2603.18915"
 
-  - title: "Hamiltonian Squares in Digraphs under Semi-Degree Conditions"
-    authors: '<a href="https://zhilanwang.github.io/">Zhilan Wang</a>, <strong>Shuo Wei</strong>, <a href="https://faculty.sdu.edu.cn/yanjin/zh_CN/index.htm">Jin Yan</a>'
-    conference: "Discrete Applied Mathematics 397 (2027), 324–332"
-    page: "https://doi.org/10.1016/j.dam.2026.10.037"
-    pdf: "https://doi.org/10.1016/j.dam.2026.10.037"
-    pdf_label: "PDF"
+articles:
+  - title: "Hamiltonian squares in digraphs under semi-degree conditions"
+    authors: [Zhilan Wang, Shuo Wei, Jin Yan]
+    journal: "Discrete Applied Mathematics"
+    volume: 397
+    year: 2027
+    pages: "324–332"
+    doi: "10.1016/j.dam.2026.10.037"

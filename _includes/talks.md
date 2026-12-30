@@ -1,36 +1,24 @@
-<h2 id="talks">Talks &amp; Conferences</h2>
-
-<div class="publications">
-<ol class="bibliography" style="margin: 0; padding-left: 18px;">
-{% for talk in site.data.talks.main %}
-<li style="margin-bottom: 14px;">
-  <div class="pub-row">
-    <div class="col-sm-12" style="position: relative; padding-right: 0; padding-left: 0;">
-      <div class="title" style="margin: 0 0 2px 0; line-height: 1.25;">
+<section id="talks" aria-labelledby="talks-heading">
+  <h2 id="talks-heading">Talks &amp; conferences</h2>
+  <ul class="events">
+    {% for talk in site.data.talks.main %}
+    <li>
+      <div class="when">{{ talk.date | escape }}<br><span class="location">{{ talk.location | escape }}</span></div>
+      <div>
         {% if talk.slides %}
-        <a href="{{ talk.slides | relative_url }}" target="_blank" rel="noopener">{{ talk.title | escape }}</a>
-        {% elsif talk.page %}
-        <a href="{{ talk.page | escape }}" target="_blank" rel="noopener">{{ talk.title | escape }}</a>
+          <h3>{{ talk.title | escape }}</h3>
         {% else %}
-        {{ talk.title | escape }}
+          <h3><a href="{{ talk.page | escape }}">{{ talk.title | escape }}</a></h3>
         {% endif %}
+        {% if talk.subtitle %}<p>{{ talk.subtitle | escape }}</p>{% endif %}
+        {% if talk.event %}<p>{{ talk.event | escape }}</p>{% endif %}
+        {% if talk.venue %}<p>{{ talk.venue | escape }}</p>{% endif %}
+        <div class="resources">
+          <span>{{ talk.role | escape }}</span>
+          {% if talk.slides %}<a href="{{ talk.slides | relative_url }}" aria-label="Slides for {{ talk.title | escape }}">Slides</a>{% endif %}
+        </div>
       </div>
-      {% if talk.subtitle %}
-      <div style="margin: 0 0 2px 0; line-height: 1.35;">{{ talk.subtitle | escape }}</div>
-      {% endif %}
-      <div class="periodical" style="margin: 0 0 4px 0; line-height: 1.35;">
-        {% if talk.event %}<em>{{ talk.event | escape }}</em><br>{% endif %}
-        {% if talk.venue %}{{ talk.venue | escape }}<br>{% endif %}
-        {{ talk.location | escape }} &middot; {{ talk.date | escape }} &middot; {{ talk.role | escape }}
-      </div>
-      {% if talk.slides %}
-      <div class="links" style="margin: 0;">
-        <a href="{{ talk.slides | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener" style="font-size:12px; padding: 1px 6px;">Slides</a>
-      </div>
-      {% endif %}
-    </div>
-  </div>
-</li>
-{% endfor %}
-</ol>
-</div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

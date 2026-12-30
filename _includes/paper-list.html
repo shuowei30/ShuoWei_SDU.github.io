@@ -1,0 +1,55 @@
+<ol class="papers" reversed>
+  {% for paper in include.papers %}
+    {% if paper.arxiv %}
+      {% assign url = "https://arxiv.org/abs/" | append: paper.arxiv %}
+      {% assign pdf = "https://arxiv.org/pdf/" | append: paper.arxiv %}
+      {% assign identifier = paper.arxiv %}
+    {% else %}
+      {% assign url = "https://doi.org/" | append: paper.doi %}
+      {% assign pdf = paper.pdf %}
+      {% assign identifier = paper.doi | replace: "/", "-" %}
+    {% endif %}
+    <li id="paper-{{ identifier }}" value="{{ forloop.rindex }}">
+      <h4><a href="{{ url }}">{{ paper.title | escape }}</a></h4>
+      <p class="authors">
+        {% for author in paper.authors -%}
+          {% assign profile = site.data.coauthors[author] -%}
+          {% if author == site.title %}<strong>{{ author }}</strong>{% elsif profile %}<a href="{{ profile }}">{{ author }}</a>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}
+        {%- endfor %}
+      </p>
+      {% if paper.summary %}<p class="summary">{{ paper.summary }}</p>{% endif %}
+      <div class="resources">
+        {% if paper.arxiv %}
+        <a class="record" href="{{ url }}">arXiv:{{ paper.arxiv }}</a>
+        {% else %}
+        <span class="journal"><em>{{ paper.journal }}</em> <b>{{ paper.volume }}</b> ({{ paper.year }}), {{ paper.pages }}</span>
+        <a href="{{ url }}" aria-label="DOI for {{ paper.title | escape }}">DOI</a>
+        {% endif %}
+        {% if pdf %}<a href="{{ pdf }}" aria-label="PDF of {{ paper.title | escape }}">PDF</a>{% endif %}
+        {% if paper.lean %}<a class="lean" href="{{ paper.lean | escape }}" aria-label="Lean formalization of {{ paper.title | escape }}">Lean</a>{% endif %}
+      </div>
+      <details class="citation">
+        <summary aria-label="BibTeX for {{ paper.title | escape }}">BibTeX</summary>
+        <div class="reference">
+          <pre tabindex="0"><code>{% if paper.arxiv %}@misc{arXiv:{{ paper.arxiv }},
+  author = { {{- paper.authors | join: " and " | escape -}} },
+  title = "{ {{- paper.bib_title | default: paper.title | escape -}} }",
+  year = {20{{ paper.arxiv | slice: 0, 2 }}},
+  eprint = { {{- paper.arxiv -}} },
+  archivePrefix = {arXiv},
+  url = { {{- url -}} }
+}{% else %}@article{doi:{{ paper.doi }},
+  author = { {{- paper.authors | join: " and " | escape -}} },
+  title = "{ {{- paper.bib_title | default: paper.title | escape -}} }",
+  journal = { {{- paper.journal -}} },
+  volume = { {{- paper.volume -}} },
+  year = { {{- paper.year -}} },
+  pages = { {{- paper.pages | replace: "–", "--" -}} },
+  doi = { {{- paper.doi -}} }
+}{% endif %}</code></pre>
+          <button type="button" hidden>Copy</button>
+        </div>
+      </details>
+    </li>
+  {% endfor %}
+</ol>
