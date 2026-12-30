@@ -26,15 +26,39 @@ layout: null
         <h1>Random walks</h1>
       </header>
       <div class="gallery">
-        {% for photo in site.data.travel %}
-        {% if forloop.first %}<div class="opening">{% endif %}
-        <figure{% if forloop.index <= 2 %} style="--aspect: {{ photo.width | times: 1.0 | divided_by: photo.height }}"{% endif %}>
-          <a href="./{{ photo.src | escape }}">
-            <img src="./{{ photo.src | escape }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}"{% if forloop.index > 2 %} loading="lazy"{% endif %}>
-          </a>
-          <figcaption>{{ photo.caption | escape }}</figcaption>
-        </figure>
-        {% if forloop.index == 2 %}</div>{% elsif forloop.first and forloop.last %}</div>{% endif %}
+        {% assign start = 0 %}
+        {% for trip in site.data.travel %}
+          {% assign following = site.data.travel[forloop.index] %}
+          {% if forloop.last or following.place != trip.place or following.month != trip.month %}
+            {% assign count = forloop.index | minus: start %}
+            {% assign photos = site.data.travel | slice: start, count %}
+            {% assign trip_id = trip.src | split: '/' | last | split: '.' | first %}
+            <section class="trip{% if count == 1 %} solo{% endif %}" id="trip-{{ trip_id | escape }}" aria-labelledby="place-{{ trip_id | escape }}">
+              <h2 id="place-{{ trip_id | escape }}">
+                <span>{{ trip.place | escape }}</span>
+                {% if trip.month and trip.month != '' %}<span class="month">{{ trip.month | escape }}</span>{% endif %}
+              </h2>
+              {% assign left = 0 %}
+              {% for photo in photos %}
+                {% if left == 0 %}
+                  {% comment %}Finish four remaining photos as two pairs.{% endcomment %}
+                  {% assign left = 3 %}
+                  {% if forloop.rindex == 4 %}{% assign left = 2 %}{% endif %}
+                  <div class="photo-row">
+                {% endif %}
+                {% assign position = start | plus: forloop.index %}
+                <figure style="--aspect: {{ photo.width | times: 1.0 | divided_by: photo.height }}">
+                  <a href="./{{ photo.src | escape }}">
+                    <img src="./{{ photo.preview | default: photo.src | escape }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" decoding="async"{% if position > 2 %} loading="lazy"{% endif %}>
+                  </a>
+                  <figcaption>{{ photo.caption | escape }}</figcaption>
+                </figure>
+                {% assign left = left | minus: 1 %}
+                {% if left == 0 or forloop.last %}</div>{% endif %}
+              {% endfor %}
+            </section>
+            {% assign start = forloop.index %}
+          {% endif %}
         {% endfor %}
       </div>
     </main>
@@ -42,7 +66,11 @@ layout: null
       <img alt="">
       <div class="controls">
         <button class="prev" type="button" aria-label="Previous photo">←</button>
-        <span id="photo-caption" aria-live="polite"></span>
+        <span aria-live="polite" aria-atomic="true">
+          <span id="photo-caption"></span>
+          <span id="photo-trip"></span>
+          <span id="photo-position"></span>
+        </span>
         <button class="next" type="button" aria-label="Next photo">→</button>
         <button class="close" type="button" aria-label="Close photo" autofocus>×</button>
       </div>

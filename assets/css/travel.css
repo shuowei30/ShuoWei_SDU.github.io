@@ -1,25 +1,39 @@
-main header { padding: 2.5rem 0 1.9rem; }
+main header { padding: 2.5rem 0 1.75rem; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); }
-.gallery { display: flex; flex-wrap: wrap; gap: 1.35rem; padding-bottom: 3rem; }
-figure { margin: 0; min-width: 0; flex: 0 0 calc((100% - 2.7rem) / 3); }
-.opening { flex-basis: 100%; display: flex; gap: 1.35rem; }
-.opening figure { flex: var(--aspect) 1 0; }
-.gallery > figure img { aspect-ratio: 4/3; object-fit: cover; }
+.gallery { --gap: clamp(.8rem, 2vw, 1.35rem); display: flex; flex-wrap: wrap; column-gap: var(--gap); }
+.trip { display: grid; gap: 1.35rem; align-content: start; flex: 1 0 100%; min-width: 0; padding-block: 1.6rem 2.1rem; }
+.trip h2 { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 1rem; font-size: clamp(1.45rem, 3vw, 1.8rem); }
+.month { color: var(--muted); font: .94rem/1.5 var(--sans); font-variant-numeric: tabular-nums; }
+.photo-row { display: flex; gap: var(--gap); min-width: 0; }
+.solo { flex-basis: calc((100% - var(--gap)) / 2); container-type: inline-size; }
+.solo h2 { display: grid; align-content: start; }
+.solo figure { max-width: calc(26rem * var(--aspect)); margin-inline: auto; }
+@container (min-width: 32rem) {
+  .solo h2 { grid-column: 1; width: min(28cqi, 16rem); }
+  .solo .photo-row { grid-column: 2; grid-row: 1; justify-content: center; }
+}
+figure { margin: 0; min-width: 0; flex: var(--aspect) 1 0; }
 figure a { display: block; border-radius: .45rem; }
 figure img { width: 100%; height: auto; display: block; border-radius: inherit; cursor: zoom-in; }
 figcaption { padding-top: .55rem; font-style: italic; color: var(--muted); font-size: 1.04rem; }
 dialog { color: white; background: transparent; width: min(94vw, 75rem); max-width: 98vw; max-height: 98dvh; border: 0; padding: 0; overflow: auto; }
-dialog::backdrop { background: rgb(15 15 14 / 95%); }
-dialog img { display: block; max-width: 100%; max-height: 78vh; max-height: 78dvh; margin-inline: auto; object-fit: contain; }
+dialog::backdrop { background: #111110; }
+dialog img { display: block; max-width: 100%; max-height: 78vh; max-height: min(78dvh, 100dvh - 7.5rem); margin-inline: auto; object-fit: contain; touch-action: pan-y pinch-zoom; }
+#photo-trip, #photo-position { display: block; font: .82rem/1.5 var(--sans); color: #ccc; font-variant-numeric: tabular-nums; text-wrap: balance; }
 .controls { display: flex; justify-content: center; align-items: center; gap: .5rem; margin: .75rem auto 0; text-align: center; }
 .controls button { border: none; color: white; background: transparent; cursor: pointer; padding: .5rem; min-width: 2.75rem; font-size: 1.4rem; }
 .controls button:hover, .controls button:focus-visible { background: #3c3b38; border-radius: .35rem; }
+.controls button:focus-visible { outline-offset: -2px; }
 .controls .close { margin-left: .5rem; }
 html:has(dialog[open]) { overflow: hidden; }
 @media (max-width: 42rem) {
-  main header { padding-block: 1.7rem; }
-  .opening { flex-direction: column; }
-  figure, .opening figure { flex: 1 0 auto; width: 100%; }
-  .gallery > figure img { aspect-ratio: auto; }
+  main header { padding-block: 1.7rem 1.3rem; }
+  .trip { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; padding-block: 1.45rem 1.7rem; }
+  .solo { flex-basis: 100%; container-type: normal; }
+  .solo h2 { display: flex; }
+  .solo figure { max-width: none; margin: 0; }
+  .photo-row { display: contents; }
   .controls { font-size: .94rem; gap: .1rem; }
+  .controls > span { min-width: 0; overflow-wrap: anywhere; }
+  dialog img { max-height: min(72dvh, 100dvh - 10rem); }
 }

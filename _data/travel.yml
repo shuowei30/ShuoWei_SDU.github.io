@@ -1,11 +1,321 @@
-- src: assets/img/avatar.jpg
-  width: 600
-  height: 789
-  caption: Above the clouds
-  alt: Shuo Wei sitting on a rocky summit above a sea of clouds.
+- place: "Shanghai, China"
+  month: "September 2026"
+  src: assets/img/walks/towers.webp
+  preview: assets/img/walks/small/towers.webp
+  width: 1200
+  height: 1600
+  caption: "Pudong, looking up"
+  alt: "Three skyscrapers taper toward the blue sky in Shanghai."
 
-- src: assets/img/background.jpg
+- place: "Shanghai, China"
+  month: "September 2026"
+  src: assets/img/walks/river.webp
+  preview: assets/img/walks/small/river.webp
+  width: 1600
+  height: 1200
+  caption: "Looking down"
+  alt: "The Huangpu River curves behind the towers and streets of Pudong."
+
+- place: "Shanghai, China"
+  month: "September 2026"
+  src: assets/img/walks/pudong.webp
+  preview: assets/img/walks/small/pudong.webp
+  width: 1200
+  height: 1600
+  caption: "Pudong at night"
+  alt: "Three illuminated towers in Shanghai converge around a patch of dark sky."
+
+- place: "Jinan, China"
+  month: "May 2026"
+  src: assets/img/background.jpg
   width: 1206
   height: 785
-  caption: Star trails over campus
-  alt: Star trails arc across the blue night sky above the illuminated university gate.
+  caption: "Star trails over Shandong University"
+  alt: "Star trails above the illuminated campus of Shandong University in Jinan."
+
+- place: "Jinan, China"
+  month: "September 2025"
+  src: assets/img/walks/sunbeams.webp
+  preview: assets/img/walks/small/sunbeams.webp
+  width: 1200
+  height: 1600
+  caption: "Through the branches"
+  alt: "Slanting rays of sunlight filter through a dense canopy."
+
+- place: "Jinan, China"
+  month: "September 2025"
+  src: assets/img/walks/falls.webp
+  preview: assets/img/walks/small/falls.webp
+  width: 1600
+  height: 1200
+  caption: "Rock steps"
+  alt: "A thin waterfall spills over shelves of sunlit rock."
+
+- place: "Rizhao, China"
+  month: "August 2025"
+  src: assets/img/walks/beacon.webp
+  preview: assets/img/walks/small/beacon.webp
+  width: 1200
+  height: 1600
+  caption: "Lighthouse"
+  alt: "Warm light circles a white tower against the dark sky."
+
+- place: "Kyoto, Japan"
+  month: "August 2025"
+  src: assets/img/walks/pagoda.webp
+  preview: assets/img/walks/small/pagoda.webp
+  width: 1600
+  height: 1200
+  caption: "Pagoda roof"
+  alt: "A pagoda’s red eaves and tall finial stand out against the clouds."
+
+- place: "Kyoto, Japan"
+  month: "August 2025"
+  src: assets/img/walks/niomon.webp
+  preview: assets/img/walks/small/niomon.webp
+  width: 1200
+  height: 1600
+  caption: "Kiyomizu-dera"
+  alt: "White curtains hang beneath the painted red beams of the Niomon gate."
+
+- place: "Yokohama, Japan"
+  month: "August 2025"
+  src: assets/img/walks/porthole.webp
+  preview: assets/img/walks/small/porthole.webp
+  width: 1557
+  height: 1600
+  caption: "Through a porthole"
+  alt: "A round window frames ships and the skyline of Yokohama."
+
+- place: "Yokohama, Japan"
+  month: "August 2025"
+  src: assets/img/walks/hikawa.webp
+  preview: assets/img/walks/small/hikawa.webp
+  width: 1200
+  height: 1600
+  caption: "Hikawa Maru"
+  alt: "Two mooring chains run from the black hull of Hikawa Maru across the water."
+
+- place: "Yokohama, Japan"
+  month: "August 2025"
+  src: assets/img/walks/bay.webp
+  preview: assets/img/walks/small/bay.webp
+  width: 1600
+  height: 1200
+  caption: "Yokohama Bay Bridge"
+  alt: "A yellow boat leaves a white wake beneath the cables of the bridge."
+
+- place: "Mount Fuji, Japan"
+  month: "August 2025"
+  src: assets/img/avatar.jpg
+  width: 600
+  height: 789
+  caption: "At the summit"
+  alt: "Shuo Wei sitting at the summit of Mount Fuji above the clouds."
+
+- place: "Mount Fuji, Japan"
+  month: "August 2025"
+  src: assets/img/walks/eighth-station.webp
+  preview: assets/img/walks/small/eighth-station.webp
+  width: 1600
+  height: 900
+  caption: "Eighth station, 3,250 m"
+  alt: "A sign in the shape of Mount Fuji stands above the clouds on the ascent."
+
+- place: "Tokyo, Japan"
+  month: "August 2025"
+  src: assets/img/walks/lantern.webp
+  preview: assets/img/walks/small/lantern.webp
+  width: 1600
+  height: 900
+  caption: "Kaminarimon"
+  alt: "A giant red lantern hangs under the painted beams of Tokyo’s Thunder Gate."
+
+- place: "Tokyo, Japan"
+  month: "August 2025"
+  src: assets/img/walks/skytree.webp
+  preview: assets/img/walks/small/skytree.webp
+  width: 1600
+  height: 900
+  caption: "Tokyo Skytree"
+  alt: "Power lines cross a street view of Tokyo Skytree between low buildings."
+
+- place: "Tokyo, Japan"
+  month: "August 2025"
+  src: assets/img/walks/akamon.webp
+  preview: assets/img/walks/small/akamon.webp
+  width: 1600
+  height: 1200
+  caption: "Akamon"
+  alt: "A tiled roof shelters the red gate at the University of Tokyo."
+
+- place: "Tokyo, Japan"
+  month: "August 2025"
+  src: assets/img/walks/torii.webp
+  preview: assets/img/walks/small/torii.webp
+  width: 1200
+  height: 1600
+  caption: "Tomioka Hachimangu at night"
+  alt: "Lamplight catches the red torii and leaves above the shrine entrance."
+
+- place: "Jinan, China"
+  month: "March 2025"
+  src: assets/img/walks/path.webp
+  preview: assets/img/walks/small/path.webp
+  width: 1200
+  height: 1600
+  caption: "A narrow path"
+  alt: "A narrow green path winds between rows of slender trunks."
+
+- place: "Jinan, China"
+  month: "October 2024"
+  src: assets/img/walks/spires.webp
+  preview: assets/img/walks/small/spires.webp
+  width: 1084
+  height: 1446
+  caption: "Twin spires"
+  alt: "Two illuminated church spires flank a rose window."
+
+- place: "Hangzhou, China"
+  month: "August 2024"
+  src: assets/img/walks/willows.webp
+  preview: assets/img/walks/small/willows.webp
+  width: 1600
+  height: 1200
+  caption: "Between the willows"
+  alt: "Stone steps climb over a garden bridge framed by weeping willows."
+
+- place: "Hangzhou, China"
+  month: "August 2024"
+  src: assets/img/walks/inlet.webp
+  preview: assets/img/walks/small/inlet.webp
+  width: 1200
+  height: 1600
+  caption: "Still water"
+  alt: "Trees on both banks cast deep green reflections in the water."
+
+- place: "Hangzhou, China"
+  month: "August 2024"
+  src: assets/img/walks/koi.webp
+  preview: assets/img/walks/small/koi.webp
+  width: 1200
+  height: 1600
+  caption: "Two koi"
+  alt: "A gold koi and an orange koi cross paths in rippled water."
+
+- place: "Zhengzhou, China"
+  month: "March 2024"
+  src: assets/img/walks/longzi-lake.webp
+  preview: assets/img/walks/small/longzi-lake.webp
+  width: 1600
+  height: 1113
+  caption: "Late afternoon at Longzi Lake"
+  alt: "Sunlight glints off two towers and forms a golden path across the lake."
+
+- place: "Beijing, China"
+  month: "February 2024"
+  src: assets/img/walks/winter-window.webp
+  preview: assets/img/walks/small/winter-window.webp
+  width: 1600
+  height: 1600
+  caption: "Through a garden window"
+  alt: "A four-lobed opening in a wall frames a red boathouse and a snow-covered pond."
+
+- place: "Beijing, China"
+  month: "February 2024"
+  src: assets/img/walks/mandarin-duck.webp
+  preview: assets/img/walks/small/mandarin-duck.webp
+  width: 1600
+  height: 1200
+  caption: "Mandarin duck"
+  alt: "A mandarin duck leaves a curved wake on pale green water."
+
+- place: "Mount Tianjie, China"
+  month: "November 2023"
+  src: assets/img/walks/cliffs.webp
+  preview: assets/img/walks/small/cliffs.webp
+  width: 1600
+  height: 1200
+  caption: "Across the gorge"
+  alt: "Sunlight falls on a line of cliffs across a wooded gorge."
+
+- place: "Mount Tianjie, China"
+  month: "November 2023"
+  src: assets/img/walks/silver-bend.webp
+  preview: assets/img/walks/small/silver-bend.webp
+  width: 1600
+  height: 1200
+  caption: "River in the haze"
+  alt: "A silver ribbon of water catches the light below overlapping blue ridges."
+
+- place: "Meili Snow Mountains, China"
+  month: "October 2023"
+  src: assets/img/walks/stars.webp
+  preview: assets/img/walks/small/stars.webp
+  width: 1200
+  height: 1600
+  caption: "After dark"
+  alt: "Stars scatter across a deep blue sky above a snowy summit."
+
+- place: "Meili Snow Mountains, China"
+  month: "October 2023"
+  src: assets/img/walks/first-light.webp
+  preview: assets/img/walks/small/first-light.webp
+  width: 1200
+  height: 1600
+  caption: "First light"
+  alt: "A sliver of pink sunlight touches the tip of a snowy peak."
+
+- place: "Yubeng, China"
+  month: "October 2023"
+  src: assets/img/walks/tea.webp
+  preview: assets/img/walks/small/tea.webp
+  width: 1200
+  height: 1600
+  caption: "Tea by the window"
+  alt: "A cup of tea on a wooden sill overlooking a misty valley."
+
+- place: "Yubeng, China"
+  month: "October 2023"
+  src: assets/img/walks/valley.webp
+  preview: assets/img/walks/small/valley.webp
+  width: 1600
+  height: 1200
+  caption: "Autumn in the valley"
+  alt: "A village and small fields lie between two steep slopes of green and gold."
+
+- place: "Yubeng, China"
+  month: "October 2023"
+  src: assets/img/walks/cloud-forest.webp
+  preview: assets/img/walks/small/cloud-forest.webp
+  width: 1200
+  height: 1600
+  caption: "Clouds in the pines"
+  alt: "Clouds drift through tall conifers above a fast stream."
+
+- place: "Yubeng, China"
+  month: "October 2023"
+  src: assets/img/walks/moss.webp
+  preview: assets/img/walks/small/moss.webp
+  width: 1600
+  height: 1200
+  caption: "Underfoot"
+  alt: "Sunlight picks out mossy rocks among dark tree trunks."
+
+- place: "Yubeng, China"
+  month: "October 2023"
+  src: assets/img/walks/flags.webp
+  preview: assets/img/walks/small/flags.webp
+  width: 1241
+  height: 1600
+  caption: "Prayer flags"
+  alt: "Colorful flags and snowy peaks reflected in a mountain pond."
+
+- place: "Mount Song, China"
+  month: "July 2023"
+  src: assets/img/walks/ridges.webp
+  preview: assets/img/walks/small/ridges.webp
+  width: 1600
+  height: 1200
+  caption: "Before sunrise"
+  alt: "Mist settles between layers of blue hills under an orange sky."
