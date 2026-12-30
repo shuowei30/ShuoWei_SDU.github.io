@@ -57,11 +57,18 @@
         <div class="bio">
           <h1>{{ site.title | escape }}</h1>
           {{ content }}
-          <nav class="contacts" aria-label="Contact and profiles">
+          <nav class="contacts" aria-label="Contact, profiles and photos">
             <a class="email" href="mailto:{{ site.email }}">{{ site.email }}</a>
             {% if site.google_scholar_link %}<a href="{{ site.google_scholar_link | escape }}">Google Scholar</a>{% endif %}
             {% if site.orcid_link %}<a href="{{ site.orcid_link }}">ORCID</a>{% endif %}
             {% if site.github_link %}<a href="{{ site.github_link }}">GitHub</a>{% endif %}
+            <a class="travel-link" href="./travel.html" aria-label="Random walks, my travel photos" title="Travel photos">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+                <path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/>
+                <circle cx="12" cy="13" r="4"/>
+              </svg>
+              Random walks
+            </a>
           </nav>
         </div>
         <div class="profile-photo">

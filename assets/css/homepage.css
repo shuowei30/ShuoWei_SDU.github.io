@@ -57,7 +57,7 @@ h4 a:hover, .events h3 a:hover { color: var(--blue); }
   border-bottom: 1px solid var(--line);
   font: 500 .95rem/1.5 var(--sans);
 }
-.navigation .wrap, .contacts, .section-heading, .search, footer { display: flex; align-items: center; }
+.navigation .wrap, .contacts, footer { display: flex; align-items: center; }
 .navigation .wrap { gap: 2.1rem; min-height: 4.25rem; }
 .navigation a { color: var(--ink); padding-block: .5rem; }
 .navigation a:hover { color: var(--blue); }
@@ -71,7 +71,7 @@ h4 a:hover, .events h3 a:hover { color: var(--blue); }
   gap: 7%;
   padding-block: 2.85rem 2.65rem;
 }
-.bio p { margin-top: .83rem; }
+.bio p { margin-top: .83rem; text-wrap: pretty; }
 .bio p a, .email { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; text-decoration-color: var(--line); }
 .bio p a:hover, .email:hover { text-decoration-color: currentColor; }
 .profile-photo { position: relative; }
@@ -113,17 +113,10 @@ h4 a:hover, .events h3 a:hover { color: var(--blue); }
 .contacts { margin-top: 1.1rem; flex-wrap: wrap; gap: .1rem 1.4rem; font: 500 .94rem/1.5 var(--sans); }
 .contacts a { padding-block: .25rem; }
 .contacts .email { color: var(--ink); }
+.travel-link { display: inline-flex; align-items: center; gap: .33rem; white-space: nowrap; }
 
 section, footer { border-top: 1px solid var(--line); }
 section { padding: 2rem 0 2.5rem; }
-.section-heading { justify-content: space-between; gap: .8rem; }
-.search { gap: .5rem; width: 13rem; padding: .4rem .6rem; border: 1px solid var(--line); border-radius: .35rem; color: var(--muted); }
-.search:focus-within { border-color: var(--blue); }
-.search input { width: 100%; min-width: 0; padding: 0; border: 0; background: transparent; color: var(--ink); font: .925rem/1.5 var(--sans); }
-.search input::placeholder { color: var(--muted); opacity: 1; }
-.search input:focus { outline: none; }
-.search svg { flex-shrink: 0; }
-.results:not(:empty) { margin-top: 1rem; color: var(--muted); font: .95rem/1.5 var(--sans); }
 .paper-group { margin-top: 1.6rem; }
 .paper-group + .paper-group { margin-top: 2.25rem; }
 .paper-group h3 { font: 650 .81rem/1.6 var(--sans); text-transform: uppercase; color: var(--blue); letter-spacing: .115em; }
@@ -161,6 +154,9 @@ summary { cursor: pointer; color: var(--blue); }
 #visitors strong { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); }
 footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; padding-block: 1.5rem 2.75rem; color: var(--muted); font: .84rem/1.5 var(--sans); }
 
+@media (max-width: 57rem) {
+  .email { flex-basis: 100%; }
+}
 @media (max-width: 50rem) {
   .intro { gap: 5%; padding-block: 2rem; }
   .events li { grid-template-columns: 10rem 1fr; }
@@ -181,11 +177,8 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; pad
   .portrait { margin-inline: auto; width: 4.8rem; height: 5.45rem; object-fit: cover; object-position: center 68%; }
   .birthday-log summary { font-size: .8rem; gap: .28rem; padding: .4rem 0; }
   .birthdays { bottom: auto; top: 100%; }
-  .contacts { margin-top: .75rem; column-gap: 1.2rem; }
-  .email { flex-basis: 100%; }
+  .contacts { margin-top: .75rem; column-gap: .9rem; }
   section { padding-block: 1.55rem; }
-  .section-heading { flex-wrap: wrap; }
-  .search { width: 10rem; }
   .paper-group { margin-top: 1.3rem; }
   .papers { margin-left: 1.38rem; }
   .papers li { padding-left: .17rem; }
@@ -199,20 +192,21 @@ footer { flex-wrap: wrap; justify-content: space-between; gap: .6rem 1.6rem; pad
   .when .location::before { content: " · "; }
   footer { align-items: start; flex-direction: column; }
 }
+@media (max-width: 27rem) {
+  .contacts { font-size: .875rem; column-gap: .75rem; }
+}
 @media (max-width: 24rem) {
-  .search { width: 100%; }
   .resources a:not(:first-child), .citation summary { margin-left: .5rem; }
   .navigation .wrap { gap: .75rem; }
   .navigation { font-size: .825rem; }
   .mark img { width: 2.1rem; }
-  .contacts { font-size: .875rem; }
+  .contacts { display: grid; grid-template-columns: max-content 1fr; column-gap: 1.5rem; }
+  .email { grid-column: 1 / -1; }
 }
 @media print {
   body { font-size: 11pt; }
-  .navigation, .search, .results, .citation, .birthday-log, footer { display: none; }
+  .navigation, .citation, .birthday-log, footer { display: none; }
   .wrap { width: 100%; }
   .intro, section { padding-block: .7rem; }
   .papers li, .events li { break-inside: avoid; }
-  .papers li[hidden] { display: list-item !important; }
-  .paper-group[hidden] { display: block !important; }
 }

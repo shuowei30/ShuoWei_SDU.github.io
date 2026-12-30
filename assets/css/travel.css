@@ -1,5 +1,4 @@
 main header { padding: 2.5rem 0 1.9rem; }
-main header p { font: 600 .82rem/1.5 var(--sans); color: var(--blue); text-transform: uppercase; letter-spacing: .12em; margin-bottom: .55rem; }
 h1 { font-size: clamp(2rem, 5vw, 3rem); }
 .gallery { display: flex; flex-wrap: wrap; gap: 1.35rem; padding-bottom: 3rem; }
 figure { margin: 0; min-width: 0; flex: 0 0 calc((100% - 2.7rem) / 3); }
