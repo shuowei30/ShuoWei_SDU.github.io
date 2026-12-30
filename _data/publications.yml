@@ -3,7 +3,6 @@ preprints:
     authors: [Yufei Chang, Yangyang Cheng, Zhilan Wang, Shuo Wei]
     arxiv: "2612.22664"
     lean: "https://github.com/shuowei30/Mader-Subdivision-Conjecture"
-    summary: "We show that every digraph with minimum outdegree at least 27<i>k</i><sup>4</sup> contains a subdivision of the transitive tournament on <i>k</i> vertices."
 
   - title: "Blowing up the Pósa–Seymour theorem"
     authors: [Zhilan Wang, Shuo Wei]
